@@ -1,222 +1,440 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ravi Raj | Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ravie Raj Singh — Web Portfolio</title>
+  <meta name="description" content="Ravie Raj Singh — B.Tech 1st year student. Learning in public. Open to mentorship.">
+  <meta name="author" content="Ravie Raj Singh">
+  <meta name="theme-color" content="#0a0a0a">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230a0a0a'/%3E%3Ctext x='50%25' y='54%25' font-family='Georgia,serif' font-size='18' fill='%23b45309' text-anchor='middle' dominant-baseline='middle'%3ER%3C/text%3E%3C/svg%3E" type="image/svg+xml">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-grid">
-      <div class="hero-content">
-        <span class="hero-eyebrow">
-          <span class="eyebrow-dot" aria-hidden="true"></span>
-          Portfolio
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Ravie Raj Singh — Home">
+        <img class="brand-mark-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' fill='%230a0a0a'/%3E%3Ctext x='50%25' y='54%25' font-family='Georgia,serif' font-size='18' fill='%23b45309' text-anchor='middle' dominant-baseline='middle'%3ER%3C/text%3E%3C/svg%3E" alt="" width="36" height="36">
+        <span class="brand-text">
+          <strong>Ravie Raj Singh</strong>
+          <em>B.Tech 1st Year Student</em>
         </span>
-
-        <h1 class="hero-title">Ravi Raj</h1>
-
-        <p class="hero-lede">Aspiring BTech CSE Student</p>
-        <p class="hero-lede">Learning C &amp; Full-Stack Web Development</p>
-
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">View Projects</a>
-          <a href="https://linkedin.com/in/ravirajhere" target="_blank" rel="noopener" class="btn btn-quiet">LinkedIn</a>
-          <a href="https://github.com/ravirajhere" target="_blank" rel="noopener" class="btn btn-quiet">GitHub</a>
-          <a href="mailto:raviraj2k09@gmail.com" class="btn btn-quiet">Email</a>
-        </div>
-      </div>
-
-      <div class="hero-side">
-        <figure class="hero-portrait">
-          <img src="assets/images/formal.jpg" alt="Ravi Raj" />
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="section" id="about">
-    <div class="section-head">
-      <span class="section-num">01 — About</span>
-      <h2>About Me</h2>
-    </div>
-    <p class="about-text">
-      Hi, I'm Ravi Raj — an aspiring BTech CSE student.
-    </p>
-    <p class="about-text">
-      I'm currently building my foundation in C programming and full-stack web development.
-      I love breaking down complex problems and building things from scratch.
-    </p>
-    <p class="about-text">
-      I believe in learning in public and improving 1% daily — one commit at a time.
-    </p>
-    <p class="about-text">
-      Currently exploring: Data Structures, C, and JavaScript.
-    </p>
-  </section>
-
-  <!-- SKILLS -->
-  <section class="section" id="skills">
-    <div class="section-head">
-      <span class="section-num">02 — Skills</span>
-      <h2>Skills</h2>
-    </div>
-
-    <div class="skills-table">
-      <div class="skills-row skills-head">
-        <span>Skill</span>
-        <span>Status</span>
-        <span>Notes</span>
-      </div>
-
-      <div class="skills-row">
-        <span>C Programming</span>
-        <span data-label="Status"><span class="pill pill-working">Intermediate</span></span>
-        <span data-label="Notes">Arrays, Functions, Pointers &amp; Logic Building</span>
-      </div>
-
-      <div class="skills-row">
-        <span>HTML</span>
-        <span data-label="Status"><span class="pill pill-working">Known</span></span>
-        <span data-label="Notes">Semantic, Accessible markup</span>
-      </div>
-
-      <div class="skills-row">
-        <span>CSS</span>
-        <span data-label="Status"><span class="pill pill-working">Known</span></span>
-        <span data-label="Notes">Responsive design, built without frameworks</span>
-      </div>
-
-      <div class="skills-row">
-        <span>JavaScript</span>
-        <span data-label="Status"><span class="pill pill-learning">Learning</span></span>
-        <span data-label="Notes">DOM, Events &amp; Logic</span>
-      </div>
-
-      <div class="skills-row">
-        <span>Python</span>
-        <span data-label="Status"><span class="pill pill-learning">Basics</span></span>
-        <span data-label="Notes">Problem solving &amp; scripting</span>
-      </div>
-
-      <div class="skills-row">
-        <span>Git &amp; GitHub</span>
-        <span data-label="Status"><span class="pill pill-working">Known</span></span>
-        <span data-label="Notes">Version control &amp; daily commits</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section class="section" id="projects">
-    <div class="section-head">
-      <span class="section-num">03 — Projects</span>
-      <h2>Projects</h2>
-    </div>
-
-    <div class="work-list">
-
-      <article class="work-item">
-        <div class="work-head">
-          <h3>Personal Portfolio</h3>
-        </div>
-        <div class="work-detail">
-          <div>
-            <dt>About</dt>
-            <dd>A clean, responsive portfolio built from scratch using only HTML, CSS and JavaScript. No frameworks.</dd>
-          </div>
-          <div>
-            <dt>Tech</dt>
-            <dd>HTML, CSS, JS</dd>
-          </div>
-        </div>
-        <div class="work-foot">
-          <a href="https://ravirajhere-portfolio.vercel.app" target="_blank" rel="noopener">Live ↗</a>
-          <a href="https://github.com/ravirajhere" target="_blank" rel="noopener" class="work-foot-secondary">GitHub ↗</a>
-        </div>
-      </article>
-
-      <article class="work-item">
-        <div class="work-head">
-          <h3>DSA Practice Repository</h3>
-        </div>
-        <div class="work-detail">
-          <div>
-            <dt>About</dt>
-            <dd>Consistently solving DSA problems with proper approach and complexity analysis.</dd>
-          </div>
-          <div>
-            <dt>Tech</dt>
-            <dd>C / Python</dd>
-          </div>
-        </div>
-        <div class="work-foot">
-          <a href="https://github.com/ravirajhere" target="_blank" rel="noopener">GitHub ↗</a>
-        </div>
-      </article>
-
-      <article class="work-item">
-        <div class="work-head">
-          <h3>Study &amp; Progress Tracker</h3>
-        </div>
-        <div class="work-detail">
-          <div>
-            <dt>About</dt>
-            <dd>A minimal tool to track daily learning and coding consistency.</dd>
-          </div>
-          <div>
-            <dt>Tech</dt>
-            <dd>JavaScript</dd>
-          </div>
-        </div>
-        <div class="work-foot">
-          <span class="work-tech">In Progress</span>
-        </div>
-      </article>
-
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="section" id="contact">
-    <div class="section-head">
-      <span class="section-num">04 — Contact</span>
-      <h2>Get In Touch</h2>
-      <p class="section-lede">Open to learning, collaborations and conversations around tech.</p>
-    </div>
-
-    <div class="contact-info">
-      <a href="mailto:raviraj2k09@gmail.com" class="contact-email">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <rect x="2" y="4" width="20" height="16" rx="2"/>
-          <path d="m22 6-10 7L2 6"/>
-        </svg>
-        raviraj2k09@gmail.com
       </a>
 
-      <div class="contact-cta">
-        <a href="mailto:raviraj2k09@gmail.com" class="btn btn-primary">Send Email</a>
-        <a href="https://linkedin.com/in/ravirajhere" target="_blank" rel="noopener" class="btn btn-quiet">LinkedIn</a>
-        <a href="https://github.com/ravirajhere" target="_blank" rel="noopener" class="btn btn-quiet">GitHub</a>
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#now">Now</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-quiet btn-resume" href="resume-ravirajhere.pdf" download>
+          <svg class="resume-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 2v8m0 0l-3-3m3 3l3-3M3 12h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="resume-label">Resume</span>
+        </a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
+          <span class="menu-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="menu-label">Menu</span>
+        </button>
       </div>
     </div>
-  </section>
+  </header>
+
+  <div class="mobile-overlay" id="mobileOverlay" hidden></div>
+
+  <aside class="mobile-nav" id="mobileNav" hidden aria-label="Mobile navigation">
+    <button class="mobile-nav-close" id="mobileNavClose" type="button" aria-label="Close menu">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+
+    <a class="mobile-nav-resume" href="resume-ravirajhere.pdf" download>
+      <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <path d="M8 2v8m0 0l-3-3m3 3l3-3M3 12h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Resume</span>
+      <span class="mobile-nav-resume-arrow" aria-hidden="true">↗</span>
+    </a>
+
+    <ul>
+      <li><a href="#work"><span>01</span>Work</a></li>
+      <li><a href="#skills"><span>02</span>Skills</a></li>
+      <li><a href="#now"><span>03</span>Now</a></li>
+      <li><a href="#about"><span>04</span>About</a></li>
+      <li><a href="#contact"><span>05</span>Contact</a></li>
+    </ul>
+
+    <div class="mobile-nav-foot">
+      <a href="https://github.com/Ravirajhere" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <a href="https://linkedin.com/in/ravirajhere" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      <a href="mailto:RaviRaj2k09@gmail.com">RaviRaj2k09@gmail.com</a>
+    </div>
+  </aside>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <span class="hero-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Learning in Public · Open to Mentorship
+          </span>
+
+          <h1 class="hero-title" id="hero-title">
+            Building <em>small things</em> that actually work.
+          </h1>
+
+          <p class="hero-lede">
+            I'm Ravie Raj — a B.Tech 1st year student building honest software on the web.
+            Currently learning DSA and shipping real projects. No tutorials, no clones — just finished work.
+          </p>
+
+          <div class="proof-bar">
+            <strong>4</strong> learning projects
+            <span class="proof-sep" aria-hidden="true">·</span>
+            <strong>DSA</strong> daily
+            <span class="proof-sep" aria-hidden="true">·</span>
+            <strong>Open</strong> to mentorship
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#work">
+              See my work
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="btn btn-quiet btn-lg" href="#contact">Get in touch</a>
+          </div>
+
+          <dl class="hero-meta">
+            <div>
+              <dt>Status</dt>
+              <dd>Open to internships &amp; mentorship</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Web Development · DSA</dd>
+            </div>
+            <div>
+              <dt>Based in</dt>
+              <dd>Bihar, India</dd>
+            </div>
+            <div>
+              <dt>Currently</dt>
+              <dd>
+                <a class="tb-commits" href="https://github.com/Ravirajhere" target="_blank" rel="noopener noreferrer">
+                  <span class="tb-commits-dot" aria-hidden="true"></span>
+                  Shipping on GitHub
+                </a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-side">
+          <figure class="hero-portrait">
+            <img src="assets/formal.jpg" alt="Ravie Raj Singh" width="88" height="88" loading="lazy">
+            <figcaption>
+              <span>Ravie Raj Singh</span>
+              <span class="photo-credit">B.Tech · 1st Year</span>
+            </figcaption>
+          </figure>
+
+          <div class="scroll-cue" aria-hidden="true">
+            <span>Scroll</span>
+            <span class="scroll-line"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <header class="section-head">
+        <span class="section-num">01 — Work</span>
+        <h2 id="work-title">Things I've <em>actually</em> built.</h2>
+        <p class="section-lede">No tutorials, no clones. Small projects I finished, shipped, and can walk through line by line.</p>
+      </header>
+
+      <div class="work-list">
+        <!-- Project 1 -->
+        <article class="work-item">
+          <div class="work-head">
+            <span class="work-year">2025</span>
+            <h3>Weather Now</h3>
+            <span class="work-tag">Vanilla JS · Open-Meteo API</span>
+          </div>
+          <dl class="work-detail">
+            <div>
+              <dt>Problem</dt>
+              <dd>Needed a no-bloat weather app that loads fast without API keys or tracking.</dd>
+            </div>
+            <div>
+              <dt>Built</dt>
+              <dd>Live weather for any city with plain-language suggestions. Uses Open-Meteo API with no backend.</dd>
+            </div>
+            <div>
+              <dt>Learned</dt>
+              <dd>async/await, API error handling, and DOM manipulation.</dd>
+            </div>
+          </dl>
+          <div class="work-foot">
+            <div class="work-foot-actions">
+              <a href="https://github.com/Ravirajhere/weather-now" target="_blank" rel="noopener noreferrer">View code ↗</a>
+            </div>
+            <span class="work-tech">HTML · CSS · JS</span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="work-item">
+          <div class="work-head">
+            <span class="work-year">2025</span>
+            <h3>SQL Practice Tool</h3>
+            <span class="work-tag">Vanilla JS · WebAssembly</span>
+          </div>
+          <dl class="work-detail">
+            <div>
+              <dt>Problem</dt>
+              <dd>Practicing SQL usually requires setting up a database server locally, which is slow.</dd>
+            </div>
+            <div>
+              <dt>Built</dt>
+              <dd>Practice SQL queries directly in your browser using real SQLite via WebAssembly. No setup, no backend.</dd>
+            </div>
+            <div>
+              <dt>Learned</dt>
+              <dd>WebAssembly integration and handling complex UI states.</dd>
+            </div>
+          </dl>
+          <div class="work-foot">
+            <div class="work-foot-actions">
+              <a href="https://github.com/Ravirajhere/sql-practice-tool" target="_blank" rel="noopener noreferrer">View code ↗</a>
+            </div>
+            <span class="work-tech">JS · SQLite · WASM</span>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="work-item">
+          <div class="work-head">
+            <span class="work-year">2025</span>
+            <h3>Quiz App</h3>
+            <span class="work-tag">Vanilla JS · localStorage</span>
+          </div>
+          <dl class="work-detail">
+            <div>
+              <dt>Problem</dt>
+              <dd>Wanted to build a timed quiz interface with persistent high scores.</dd>
+            </div>
+            <div>
+              <dt>Built</dt>
+              <dd>A JavaScript quiz with a 30s timer, instant feedback, and high score saved in localStorage.</dd>
+            </div>
+            <div>
+              <dt>Learned</dt>
+              <dd>State management in vanilla JS and working with browser storage.</dd>
+            </div>
+          </dl>
+          <div class="work-foot">
+            <div class="work-foot-actions">
+              <a href="https://github.com/Ravirajhere/quiz-app" target="_blank" rel="noopener noreferrer">View code ↗</a>
+            </div>
+            <span class="work-tech">HTML · CSS · JS</span>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="work-item">
+          <div class="work-head">
+            <span class="work-year">2025</span>
+            <h3>Expense Splitter</h3>
+            <span class="work-tag">Vanilla JS · Algorithms</span>
+          </div>
+          <dl class="work-detail">
+            <div>
+              <dt>Problem</dt>
+              <dd>Splitting group expenses manually always ends up with messy math and awkward reminders.</dd>
+            </div>
+            <div>
+              <dt>Built</dt>
+              <dd>Split group expenses and auto-settle debts using a greedy algorithm. No backend, no login required.</dd>
+            </div>
+            <div>
+              <dt>Learned</dt>
+              <dd>Translating algorithmic logic into practical web features.</dd>
+            </div>
+          </dl>
+          <div class="work-foot">
+            <div class="work-foot-actions">
+              <a href="https://github.com/Ravirajhere/expense-splitter" target="_blank" rel="noopener noreferrer">View code ↗</a>
+            </div>
+            <span class="work-tech">JS · Algorithms</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <header class="section-head">
+        <span class="section-num">02 — Skills</span>
+        <h2 id="skills-title">What I <em>know</em>, honestly.</h2>
+        <p class="section-lede">No percent bars. No fake badges. Just what I've used.</p>
+      </header>
+
+      <div class="skills-table">
+        <div class="skills-row skills-head" role="row" aria-hidden="true">
+          <span>Skill</span><span>Status</span><span>Notes</span>
+        </div>
+        <div class="skills-row">
+          <span>HTML / CSS</span>
+          <span data-label="Status"><span class="pill pill-working">Working</span></span>
+          <span data-label="Notes">Semantic HTML, flexbox, grid, responsive</span>
+        </div>
+        <div class="skills-row">
+          <span>JavaScript</span>
+          <span data-label="Status"><span class="pill pill-working">Working</span></span>
+          <span data-label="Notes">DOM, fetch, async/await, localStorage</span>
+        </div>
+        <div class="skills-row">
+          <span>C++</span>
+          <span data-label="Status"><span class="pill pill-learning">Learning</span></span>
+          <span data-label="Notes">DSA — arrays, strings, basic algorithms</span>
+        </div>
+        <div class="skills-row">
+          <span>Git &amp; GitHub</span>
+          <span data-label="Status"><span class="pill pill-working">Working</span></span>
+          <span data-label="Notes">Branching, commits, deployments</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOW -->
+    <section class="section" id="now" aria-labelledby="now-title">
+      <header class="section-head">
+        <span class="section-num">03 — Now</span>
+        <h2 id="now-title">What I'm <em>on</em> right now.</h2>
+      </header>
+
+      <div class="now-list">
+        <div class="now-item">
+          <span class="now-icon" aria-hidden="true">📚</span>
+          <div class="now-body">
+            <strong>Learning DSA in C++</strong>
+            <span>Arrays, strings, and 2-pointers. Trying to solve problems daily.</span>
+          </div>
+        </div>
+        <div class="now-item">
+          <span class="now-icon" aria-hidden="true">🛠️</span>
+          <div class="now-body">
+            <strong>Building small, practical web tools</strong>
+            <span>Using vanilla JS to build tools that solve real, small problems (like the SQL tool).</span>
+          </div>
+        </div>
+      </div>
+      <p class="now-updated">Last updated · December 2025</p>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <header class="section-head">
+        <span class="section-num">04 — About</span>
+        <h2 id="about-title">Who I <em>am</em>.</h2>
+      </header>
+
+      <p class="about-text">
+        I'm Ravie — a B.Tech 1st year student from Bihar. I started coding because I wanted to build things, not just consume them. 
+      </p>
+      <p class="about-text">
+        Right now, my focus is on learning in public. I'd rather build four small, practical tools (like a SQL practice app or a weather dashboard) than start ten massive projects and finish none. I'm looking for mentorship and opportunities to learn from people who've been at it longer than I have.
+      </p>
+    </section>
+
+    <!-- CONTACT (No Form, just Copy & Link) -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <header class="section-head">
+        <span class="section-num">05 — Contact</span>
+        <h2 id="contact-title">Let's <em>talk</em>.</h2>
+        <p class="section-lede">Open to mentorship, internships, or just a chat about code. Click to copy my email.</p>
+      </header>
+
+      <div class="contact-grid" style="grid-template-columns: 1fr;"> <!-- 1fr overrides 2-col layout since form is gone -->
+        <div class="contact-info">
+          <button class="contact-email" id="copyEmail" type="button" aria-label="Copy email address">
+            <span id="emailText">RaviRaj2k09@gmail.com</span>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <rect x="3" y="3" width="9" height="9" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M6 6v9h9V6H6z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+
+          <p class="contact-note">Click to copy · Or reach out on socials</p>
+
+          <div class="contact-cta">
+            <a class="btn btn-quiet" href="https://github.com/Ravirajhere" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a class="btn btn-quiet" href="https://linkedin.com/in/ravirajhere" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a class="btn btn-quiet" href="mailto:RaviRaj2k09@gmail.com">Send Email ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <!-- FOOTER -->
   <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col footer-brand-col">
+        <a class="footer-brand" href="#home">
+          <img class="footer-brand-icon" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' fill='%230a0a0a'/%3E%3Ctext x='50%25' y='54%25' font-family='Georgia,serif' font-size='14' fill='%23b45309' text-anchor='middle' dominant-baseline='middle'%3ER%3C/text%3E%3C/svg%3E" alt="" width="28" height="28">
+          Ravie Raj Singh
+        </a>
+        <p class="footer-tag">B.Tech 1st Year Student. Learning in public.</p>
+      </div>
+
+      <div class="footer-col">
+        <span class="footer-label">Find me</span>
+        <ul>
+          <li><a href="https://github.com/Ravirajhere" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://linkedin.com/in/ravirajhere" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <span class="footer-label">Elsewhere</span>
+        <ul>
+          <li><a href="resume-ravirajhere.pdf" download>Resume</a></li>
+          <li><a href="mailto:RaviRaj2k09@gmail.com">Email</a></li>
+        </ul>
+      </div>
+    </div>
+
     <div class="footer-bottom">
-      <p>© Ravi Raj</p>
-      <p>Built With ❤️ &amp; Curiosity</p>
+      <p>
+        <img class="footer-mini-icon" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='2' fill='%230a0a0a'/%3E%3Ctext x='50%25' y='54%25' font-family='Georgia,serif' font-size='9' fill='%23b45309' text-anchor='middle' dominant-baseline='middle'%3ER%3C/text%3E%3C/svg%3E" alt="" width="16" height="16">
+        © <span id="year">2026</span> Ravie Raj Singh
+      </p>
+      <div class="footer-kbd">
+        <span>Built with vanilla HTML, CSS, JS</span>
+      </div>
     </div>
   </footer>
 
-  <script src="js/script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
